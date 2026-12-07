@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Get a library card – Lagos Community Library</title>
+  <!-- NDS stylesheet: tokens, base type and every component -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@nigerian-design-system/styles@1.2.0/dist/nds.css" />
+  <!-- Inter, the NDS typeface. Self-host it in production. -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" />
+  <style>
+    /* Page layout only. Tokens only; no nds-* class is restyled. */
+    .page { padding-block: var(--nds-layout-block-gap) var(--nds-layout-section-gap); }
+    .page > * + * { margin-top: var(--nds-layout-block-gap); }
+    .lead {
+      font-size: var(--nds-typography-body-large-size);
+      line-height: var(--nds-typography-body-large-line-height);
+      letter-spacing: var(--nds-typography-body-large-letter-spacing);
+      color: var(--nds-color-text-secondary);
+      max-width: 40em;
+    }
+    .form { display: grid; gap: var(--nds-spacing-400); max-width: 40em; justify-items: start; }
+    .form > * { width: 100%; }
+    .form > .nds-button { width: auto; }
+    /* The header markup differs by device. Show one per breakpoint. */
+    .header-mobile { display: block; }
+    .header-desktop { display: none; }
+    @media (min-width: 1280px) {
+      .header-mobile { display: none; }
+      .header-desktop { display: block; }
+    }
+  </style>
+</head>
+<body>
+  <!-- Generated from service-page.tsx with the React kit, so the markup matches NDS exactly. -->
+  <div class="header-mobile">
+    <div class="nds-container"><header class="nds-header nds-header--mobile nds-header--menu-drill-down" role="banner"><div class="nds-header__inner"><div class="nds-header__identity-row"><a class="nds-lockup nds-lockup--government-service nds-lockup--mobile" href="/" aria-label="Lagos Community Library home"><img class="nds-lockup__logo" src="logo.svg" width="90" height="56" alt="Lagos Community Library"/></a></div><div class="nds-header__divider" aria-hidden="true"></div><div class="nds-header__nav-row"><nav class="nds-primary-nav" aria-label="Main"><button type="button" class="nds-primary-nav__trigger nds-primary-nav__menu-trigger" aria-expanded="false" aria-controls="header-mobile-nav"><span class="nds-primary-nav__menu-icon" aria-hidden="true"></span><span class="nds-primary-nav__trigger-label">Menu</span></button><ul class="nds-primary-nav__list nds-primary-nav__list--mobile" id="header-mobile-nav" hidden=""><li class="nds-primary-nav__item"><a class="nds-primary-nav__link" href="/">Home</a></li><li class="nds-primary-nav__item"><a class="nds-primary-nav__link nds-primary-nav__link--current" href="/membership" aria-current="page">Membership</a></li><li class="nds-primary-nav__item"><a class="nds-primary-nav__link" href="/events">Events</a></li><li class="nds-primary-nav__item"><a class="nds-primary-nav__link" href="/contact">Contact us</a></li></ul></nav><button type="button" class="nds-header__search-trigger" aria-label="Search"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false" class="nds-header__search-trigger-icon"><path d="M232.49,215.51,185,168a92.12,92.12,0,1,0-17,17l47.53,47.54a12,12,0,0,0,17-17ZM44,112a68,68,0,1,1,68,68A68.07,68.07,0,0,1,44,112Z"></path></svg></button></div><div class="nds-header__divider" aria-hidden="true"></div></div><div class="nds-header__brand-rule" aria-hidden="true"></div></header></div>
+  </div>
+  <div class="header-desktop">
+    <div class="nds-container"><header class="nds-header nds-header--desktop" role="banner"><div class="nds-header__inner"><div class="nds-header__identity-row"><a class="nds-lockup nds-lockup--government-service nds-lockup--desktop" href="/" aria-label="Lagos Community Library home"><img class="nds-lockup__logo" src="logo.svg" width="90" height="56" alt="Lagos Community Library"/></a><div class="nds-header__search"><form class="nds-text-input nds-text-input--search" role="search" action="/search" method="get"><label class="nds-text-input__label nds-sr-only" for="header-site-search">Search website</label><div class="nds-text-input__control-wrap"><input class="nds-text-input__control" type="search" id="header-site-search" placeholder="Search website" name="q"/><button type="submit" class="nds-text-input__search-action" aria-label="Search"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true" focusable="false" class="nds-text-input__search-icon"><path d="M232.49,215.51,185,168a92.12,92.12,0,1,0-17,17l47.53,47.54a12,12,0,0,0,17-17ZM44,112a68,68,0,1,1,68,68A68.07,68.07,0,0,1,44,112Z"></path></svg></button></div></form></div></div><div class="nds-header__divider" aria-hidden="true"></div><div class="nds-header__nav-row"><nav class="nds-primary-nav" aria-label="Main"><ul class="nds-primary-nav__list nds-primary-nav__list--desktop"><li class="nds-primary-nav__item"><a class="nds-primary-nav__link" href="/">Home</a></li><li class="nds-primary-nav__item"><a class="nds-primary-nav__link nds-primary-nav__link--current" href="/membership" aria-current="page">Membership</a></li><li class="nds-primary-nav__item"><a class="nds-primary-nav__link" href="/events">Events</a></li><li class="nds-primary-nav__item"><a class="nds-primary-nav__link" href="/contact">Contact us</a></li></ul></nav></div><div class="nds-header__divider" aria-hidden="true"></div></div><div class="nds-header__brand-rule" aria-hidden="true"></div></header></div>
+  </div>
+<main class="nds-container page"><nav class="nds-breadcrumb" aria-label="Breadcrumb"><ol class="nds-breadcrumb__list"><li class="nds-breadcrumb__item"><a class="nds-breadcrumb__link" href="/">Home</a></li><li class="nds-breadcrumb__item nds-breadcrumb__item--parent"><a class="nds-breadcrumb__link" href="/membership">Membership</a></li><li class="nds-breadcrumb__item nds-breadcrumb__item--current" aria-current="page">Get a library card</li></ol></nav><h1>Get a library card</h1><p class="lead">A library card lets you borrow up to 6 books at a time from any of our branches. It&#x27;s free.</p><div class="nds-alert nds-alert--info nds-alert--default" role="status"><div class="nds-alert__inner"><span class="nds-sr-only">Information: </span><p class="nds-alert__message">Have proof of your address ready. You&#x27;ll need it to get your card.</p></div></div><form class="form" noValidate=""><div class="nds-text-input"><div class="nds-text-input__label-row"><label class="nds-text-input__label" for="full-name">Full name</label><span class="nds-text-input__required" aria-hidden="true">*</span></div><div class="nds-text-input__control-wrap"><input class="nds-text-input__control" type="text" id="full-name" required="" autoComplete="name" name="fullName"/></div></div><div class="nds-text-input"><div class="nds-text-input__label-row"><label class="nds-text-input__label" for="email">Email address</label><span class="nds-text-input__required" aria-hidden="true">*</span></div><div class="nds-text-input__control-wrap"><input class="nds-text-input__control" type="email" id="email" required="" autoComplete="email" aria-describedby="email-hint" name="email"/></div><p class="nds-text-input__hint" id="email-hint">We&#x27;ll email you when your card is ready.</p></div><div class="nds-text-input nds-text-input--phone"><div class="nds-text-input__label-row"><label class="nds-text-input__label" for="phone">Phone number</label><span class="nds-text-input__optional">(optional)</span></div><div class="nds-text-input__control-wrap"><span class="nds-text-input__prefix" aria-hidden="true">+234</span><input class="nds-text-input__control" type="tel" id="phone" autoComplete="tel-national" inputMode="numeric" name="phone"/></div></div><fieldset class="nds-radio-group"><legend class="nds-radio-group__legend">How do you want to get your card?</legend><div class="nds-radio-group__options"><div class="nds-radio"><input class="nds-radio__input" type="radio" id="collection-branch" name="collection" value="branch"/><label class="nds-radio__label" for="collection-branch"><span class="nds-radio__control" aria-hidden="true"></span><span class="nds-radio__text">Collect it from a branch</span></label></div><div class="nds-radio"><input class="nds-radio__input" type="radio" id="collection-post" name="collection" value="post"/><label class="nds-radio__label" for="collection-post"><span class="nds-radio__control" aria-hidden="true"></span><span class="nds-radio__text">Get it by post</span></label></div></div></fieldset><button type="submit" class="nds-button nds-button--primary nds-button--md">Apply for a library card</button></form></main><footer class="nds-footer nds-footer--compact nds-footer--size-xl" aria-label="Site footer"><div class="nds-footer__inner"><div class="nds-footer__identity-row"><a class="nds-footer__identity" href="/"><img class="nds-footer__logo" src="logo.svg" width="64" height="40" alt=""/><span class="nds-footer__name"><span class="nds-footer__name-text">Lagos Community Library</span></span></a><div class="nds-footer__social"></div></div><div class="nds-footer__legal"><ul class="nds-footer__legal-links"><li><a class="nds-footer__link" href="/privacy">Privacy policy</a></li><li><button type="button" class="nds-footer__link" data-nds-cookie-settings="true">Cookie settings</button></li><li><a class="nds-footer__link" href="/accessibility">Accessibility statement</a></li></ul><p class="nds-footer__copyright">© Lagos Community Library</p></div></div></footer>
+  <script>
+    // Mobile menu. Opens the same panel the React kit renders: a dialog inside
+    // .nds-header__inner listing the main navigation links. Escape or Close shuts it.
+    document.querySelectorAll('.nds-primary-nav__menu-trigger').forEach(function (trigger) {
+      var list = document.getElementById(trigger.getAttribute('aria-controls'));
+      var host = trigger.closest('.nds-header').querySelector('.nds-header__inner');
+      var panel = null;
+
+      function close() {
+        if (!panel) return;
+        panel.remove();
+        panel = null;
+        trigger.setAttribute('aria-expanded', 'false');
+        document.removeEventListener('keydown', onKey);
+        trigger.focus();
+      }
+      function onKey(event) { if (event.key === 'Escape') close(); }
+
+      function open() {
+        var rows = Array.prototype.map.call(list.querySelectorAll('a'), function (link) {
+          var current = link.getAttribute('aria-current') === 'page';
+          return '<li class="nds-primary-nav__mobile-row' + (current ? ' nds-primary-nav__mobile-row--current' : '') + '">' +
+            '<a class="nds-primary-nav__mobile-link" href="' + link.getAttribute('href') + '"' + (current ? ' aria-current="page"' : '') + '>' +
+            link.textContent + '</a></li>';
+        }).join('');
+        panel = document.createElement('div');
+        panel.className = 'nds-primary-nav__mobile-overlay';
+        panel.setAttribute('role', 'dialog');
+        panel.setAttribute('aria-modal', 'true');
+        panel.setAttribute('aria-label', 'Menu');
+        panel.innerHTML = '<div class="nds-primary-nav__mobile-panel"><p class="nds-primary-nav__mobile-bar">' +
+          '<button type="button" class="nds-primary-nav__mobile-close" aria-label="Close menu">' +
+          '<span class="nds-primary-nav__mobile-close-icon" aria-hidden="true"></span><span>Close</span></button>' +
+          '<span class="nds-primary-nav__mobile-title">Menu</span></p>' +
+          '<ul class="nds-primary-nav__mobile-list">' + rows + '</ul></div>';
+        host.appendChild(panel);
+        panel.querySelector('.nds-primary-nav__mobile-close').addEventListener('click', close);
+        trigger.setAttribute('aria-expanded', 'true');
+        document.addEventListener('keydown', onKey);
+        panel.querySelector('.nds-primary-nav__mobile-close').focus();
+      }
+
+      trigger.addEventListener('click', function () { panel ? close() : open(); });
+    });
+  </script>
+</body>
+</html>
