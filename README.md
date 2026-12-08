@@ -78,7 +78,7 @@ The kit tells agents to use these marks only on government sites. On every other
 
 ## Figma library
 
-The same components and tokens are also in a Figma library: https://www.figma.com/design/AuJsZEzr9u8lQb1XppSqWE
+The same components and tokens are also in a Figma library, free on Figma Community: https://www.figma.com/community/file/1711848965376680472
 
 Each component's description lists its React component and props, so designers and agents reading the file see the code to use.
 
